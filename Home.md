@@ -1,1 +1,1 @@
-Welcome to the vcdat wiki!
+![](http://aims-group.github.io/img/cdat-flow.png)
