@@ -8,14 +8,13 @@ Project: [vCDAT](https://github.com/UV-CDAT/vcdat)
 ---
 
 Process
-1. github / [Git Flow](https://guides.github.com/introduction/flow/index.html)
-  * Forking
-  * Branching / feature branches
-  * Merge request (with tests)
-  * Code review (please pray NO LGTMs)
+* github / [Git Flow](https://guides.github.com/introduction/flow/index.html)
+  * Fork
+  * Feature Branch
+  * Merge Request (with tests)
+  * Code review 
   * Merging 
-2. Tests
-3. Testing: [Travis](https://travis-ci.com) 
+  * Testing: [Travis](https://travis-ci.com) 
 
 ---
 
