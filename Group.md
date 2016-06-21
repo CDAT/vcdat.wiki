@@ -2,9 +2,11 @@ Leads: Sam / Matthew
 Project: [vCDAT](https://github.com/UV-CDAT/vcdat)     
   * Current version [UV-CDAT](https://github.com/UV-CDAT/uvcdat) 
     * [Install Instructions](https://github.com/UV-CDAT/uvcdat/wiki/Install-using-Anaconda)
-  * Old Web version [CDATWeb](https://github.com/UV-CDAT/cdatweb)
-  * old new [GUI](https://github.com/UV-CDAT/cdatgui)     
+  * Web version [CDATWeb](https://github.com/UV-CDAT/cdatweb)
+  * New [GUI](https://github.com/UV-CDAT/cdatgui)   
+  
 
+/Users/harris112/Desktop/Screen Shot 2016-06-21 at 2.26.56 PM.png
 ---
 
 Process
@@ -28,6 +30,7 @@ Stack:
 ---
 
 Testing:
+* Anna and Ed are looking in to them now
 
 ---
 
