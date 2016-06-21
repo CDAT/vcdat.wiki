@@ -5,8 +5,6 @@ Project: [vCDAT](https://github.com/UV-CDAT/vcdat)
   * Web version [CDATWeb](https://github.com/UV-CDAT/cdatweb)
   * New [GUI](https://github.com/UV-CDAT/cdatgui)   
   
-
-/Users/harris112/Desktop/Screen Shot 2016-06-21 at 2.26.56 PM.png
 ---
 
 Process
