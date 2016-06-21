@@ -32,11 +32,11 @@ Testing:
 ---
 
 Plotting Libraries:
-[d3](https://d3js.org)
-[Canvas](http://canvasjs.com)
-[VTK](https://kitware.github.io/vtk-js/)
-[VCS](http://uvcdat.llnl.gov/documentation/vcs/vcs.html)
-[matplotlib](http://matplotlib.org)
+* [d3](https://d3js.org)
+* [Canvas](http://canvasjs.com)
+* [VTK](https://kitware.github.io/vtk-js/)
+* [VCS](http://uvcdat.llnl.gov/documentation/vcs/vcs.html)
+* [matplotlib](http://matplotlib.org)
 
 ---
 
