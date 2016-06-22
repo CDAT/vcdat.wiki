@@ -9,3 +9,4 @@
 #### ToDos
 * build a local version of cdatweb and vis server (Dan, Matthew, Sam)
 * build a vis-server uv-cdat version with Anaconda (Jon, Sam)
+* VCS outline (Matt, Sam)
