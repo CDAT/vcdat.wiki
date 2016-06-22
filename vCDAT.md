@@ -24,6 +24,7 @@ Stack:
 * [BackBone](http://backbonejs.org)
 * [Flask](http://flask.pocoo.org)
 * [SQLAlchemy](http://www.sqlalchemy.org)
+* [Gunicorn](http://gunicorn.org)
 
 ---
 
