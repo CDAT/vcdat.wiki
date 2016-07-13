@@ -7,7 +7,9 @@
     * init 
 * [Webpack](https://www.youtube.com/watch?annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc&v=9kJVYpOqcVU
 ) 
-  * lodash
+  * loads
+* [generator functions](https://www.youtube.com/watch?v=QO07THdLWQo)
+  * `yield` -> `await` 
 * [ES6](https://www.youtube.com/watch?v=AfWYO8t7ed4&list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif) (2 videos)
   * babeljs.io
   * destructing
@@ -16,8 +18,6 @@
     * `let` is the new `var`
     * `const` most the time
   * class
-  * [generator functions](https://www.youtube.com/watch?v=QO07THdLWQo)
-    * yield -> await 
   * arrow functions
 * [BackBone]
 * [React](https://www.youtube.com/watch?v=MhkGQAoc7bc&list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b)
