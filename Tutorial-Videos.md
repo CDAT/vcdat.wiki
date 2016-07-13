@@ -10,8 +10,8 @@
 ))
   * [loaders](http://webpack.github.io/docs/loaders.html)
 * Async JS ([Video](https://www.youtube.com/watch?annotation_id=annotation_1449687199&feature=iv&list=UUVTlvUkGslCV_h-nSAId8Sw&src_vid=QO07THdLWQo&v=obaSQBBWZLk))
-  * Callbacks
-    * `ajax`
+  * [jQuery](http://api.jquery.com) callbacks
+    * [.ajax](http://api.jquery.com/jQuery.ajax/)
   * Promises
     * `get`, `then`, `when`
   * Generators
