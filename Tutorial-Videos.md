@@ -6,8 +6,8 @@
   * [Node Package Manager (npm)](https://docs.npmjs.com) 
     * [install](https://docs.npmjs.com/cli/install)
     * [init](https://docs.npmjs.com/cli/init) 
-* [Webpack](http://webpack.github.io/docs/) [Video](https://www.youtube.com/watch?annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc&v=9kJVYpOqcVU
-)
+* [Webpack](http://webpack.github.io/docs/) ([Video](https://www.youtube.com/watch?annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc&v=9kJVYpOqcVU
+))
   * loads
 * [Async JS](https://www.youtube.com/watch?annotation_id=annotation_1449687199&feature=iv&list=UUVTlvUkGslCV_h-nSAId8Sw&src_vid=QO07THdLWQo&v=obaSQBBWZLk) (Video)
   * Callbacks
