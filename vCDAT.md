@@ -29,7 +29,8 @@ Stack:
 ---
 
 Testing:
-* Anna and Ed are looking in to them now
+Instructions on how to install and set up KARMA + MOCHA + TRAVIS
+* [Karma/Mocha/Travis](https://github.com/pawpepe/testingTools-/wiki)
 
 ---
 
