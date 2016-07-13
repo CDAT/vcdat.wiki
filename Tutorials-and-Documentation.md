@@ -18,7 +18,7 @@
   * [bluebird](http://bluebirdjs.com/docs/getting-started.html)
 * generator functions ([Video](https://www.youtube.com/watch?v=QO07THdLWQo))
   * `yield` -> `await` 
-* ES6 ([2 Videos](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif))
+* [ES6](http://es6-features.org/#GeneratorFunctionDirectUse) ([2 Videos](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif))
   * babeljs.io
   * destructing
   * template strings
@@ -27,6 +27,5 @@
     * `const` most the time
   * class
   * arrow functions
-* [BackBone](http://backbonejs.org)
 * React ([Videos 1 - 14](https://www.youtube.com/playlist?list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b))
 * Redux ([Videos15 - 21](https://www.youtube.com/playlist?list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b))
