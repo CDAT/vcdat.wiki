@@ -16,7 +16,7 @@
     * `let` is the new `var`
     * `const` most the time
   * class
-  * [generator functions](https://www.youtube.com/watch?v=AfWYO8t7ed4&list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif)
+  * [generator functions](https://www.youtube.com/watch?v=QO07THdLWQo)
     * yield -> await 
   * arrow functions
 * [BackBone]
