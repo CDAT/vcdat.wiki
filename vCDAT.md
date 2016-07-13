@@ -31,7 +31,8 @@ Stack:
 Testing:
 
 Instructions on how to install and set up KARMA + MOCHA + TRAVIS
-* [Karma/Mocha/Travis](https://github.com/pawpepe/testingTools-/wiki)
+* [Karma - Mocha - Travis](https://github.com/pawpepe/testingTools-/wiki)
+* [Mocha](https://github.com/pawpepe/testingTools-/wiki/Mocha)
 
 ---
 
