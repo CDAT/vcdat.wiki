@@ -1,14 +1,20 @@
 ####[Tutorial Page](https://www.youtube.com/c/learncodeacademy/playlists)
-* [NodeJS](https://www.youtube.com/watch?annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc&v=9kJVYpOqcVU)
-  * CommonJS
+**Mostly in Order**
+* [NodeJS](https://www.youtube.com/watch?annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc&v=9kJVYpOqcVU) (Video)
+  * [CommonJS](http://requirejs.org/docs/commonjs.html) (docs)
   * modules
   * npm 
     * install
     * init 
 * [Webpack](https://www.youtube.com/watch?annotation_id=annotation_4139363737&feature=iv&src_vid=MhkGQAoc7bc&v=9kJVYpOqcVU
-) 
+) (Video)
   * loads
-* [promises](https://www.youtube.com/watch?annotation_id=annotation_1449687199&feature=iv&list=UUVTlvUkGslCV_h-nSAId8Sw&src_vid=QO07THdLWQo&v=obaSQBBWZLk)
+* [Async JS](https://www.youtube.com/watch?annotation_id=annotation_1449687199&feature=iv&list=UUVTlvUkGslCV_h-nSAId8Sw&src_vid=QO07THdLWQo&v=obaSQBBWZLk) (Video)
+  * Callbacks
+    * `ajax`
+  * Promises
+    * `get`, `then`, `when`
+  * Generators
 * [generator functions](https://www.youtube.com/watch?v=QO07THdLWQo)
   * `yield` -> `await` 
 * [ES6](https://www.youtube.com/watch?v=AfWYO8t7ed4&list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif) (2 videos)
