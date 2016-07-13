@@ -26,6 +26,6 @@
     * `const` most the time
   * class
   * arrow functions
-* [BackBone]
+* [BackBone](http://backbonejs.org)
 * React ([Videos 1 - 14](https://www.youtube.com/playlist?list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b))
 * Redux ([Videos15 - 21](https://www.youtube.com/playlist?list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b))
