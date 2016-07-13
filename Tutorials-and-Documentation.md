@@ -15,6 +15,7 @@
   * Promises
     * `get`, `then`, `when`
   * Generators
+  * [bluebird](http://bluebirdjs.com/docs/getting-started.html)
 * generator functions ([Video](https://www.youtube.com/watch?v=QO07THdLWQo))
   * `yield` -> `await` 
 * ES6 ([2 Videos](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif))
