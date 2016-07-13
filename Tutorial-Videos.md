@@ -17,7 +17,7 @@
   * Generators
 * generator functions ([Video](https://www.youtube.com/watch?v=QO07THdLWQo))
   * `yield` -> `await` 
-* ES6 ([2 Videos](https://www.youtube.com/watch?v=AfWYO8t7ed4&list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif))
+* ES6 ([2 Videos](https://www.youtube.com/playlist?list=PLoYCgNOIyGACDQLaThEEKBAlgs4OIUGif))
   * babeljs.io
   * destructing
   * template strings
@@ -27,4 +27,5 @@
   * class
   * arrow functions
 * [BackBone]
-* React ([Many Videos](https://www.youtube.com/watch?v=MhkGQAoc7bc&list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b))
+* React ([Videos 1 - 14](https://www.youtube.com/playlist?list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b))
+* Redux ([Videos15 - 21](https://www.youtube.com/playlist?list=PLoYCgNOIyGABj2GQSlDRjgvXtqfDxKm5b))
