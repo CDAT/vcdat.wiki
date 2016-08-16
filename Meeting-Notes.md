@@ -1,6 +1,4 @@
-### 6/14/16
 
-### 6/22/116
 
 ### 6/29/16
 Present: Matthew H, Sam F, Dean W, Val, Charles D, Sterling B, Anna P, Edward B, Joh B, Aashish
@@ -13,3 +11,11 @@ Present: Matthew H, Sam F, Dean W, Val, Charles D, Sterling B, Anna P, Edward B,
 * Jons vcs.js demo and move to UV-CDAT
 * Matthew Clean up CDATWeb and merge CDATWeb_2.0 to master
 * LLNL Team vCDAT development 
+
+---
+
+### 6/22/116
+
+---
+
+### 6/14/16
