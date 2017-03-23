@@ -1,19 +1,20 @@
-    cd ~/vcdat
-    git fetch --all
-    git pull upstream master
-    ./scripts/setup_mac.sh
+## Updating VCDAT
 
-    cd ~/vcs-widgets
-    git fetch --all
-    git pull upstream master
-    
-    source activate vcdat
-    npm install
+```
+cd vcdat
+git pull
+./scripts/setup_mac.sh
+cd frontend
+npm install
+```
 
-    cd ~/vcdat
-    npm link vcs-widgets
-    ./scritps/autorun.sh
+## Updating VCS-Widgets
 
+If you're `npm link`ed, you need to:
 
+```
+cd vcs-widgets
+git pull
+```
 
-    
+If you're not, `vcs-widgets` will be updated to the most recent package when you do `npm install` above.
