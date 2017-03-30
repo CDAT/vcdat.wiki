@@ -1,4 +1,4 @@
-The first thing I do is "cd ~/projects/UV-CDAT" then I cloned vcdat "git clone git@github.com:USERNAME/vcdat.git". After that I cd vcdat , then I ran the following script "./scripts/setup_mac.sh". Now that I have a built ready version of vcdat the next set of commands will show how to create a conda package and upload it to my user account.
+The first thing I do is "**cd ~/projects/UV-CDAT**" then I cloned vcdat "**git clone git@github.com:USERNAME/vcdat.git**". After that I "**cd vcdat**" , then I ran the following script "**./scripts/setup_mac.sh**". Now that I have a built ready version of vcdat the next set of commands will show how to create a conda package and upload it to my user account. Still in vcdat
 
 1.	mkdir conda-recipe  
 2.	cd conda-recipe  
