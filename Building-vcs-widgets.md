@@ -2,8 +2,11 @@
 
 The vcs-widgets were built and pushed to the npm repo in the vcdat recipe build.sh file. 
 This file is located in 
+
      projects/UV-CDAT/vcdat/vcdat
+
      vi conda-recipe/vcdat/build.sh
+
 
 ***
 
