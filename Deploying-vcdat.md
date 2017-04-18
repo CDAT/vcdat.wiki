@@ -24,6 +24,7 @@
 2.	anaconda upload --force [path/to/conda/on/your/system]/conda-bld/[os]/vcdat-[version]-py27_0.tar.bz2 -u [CONDA_USERNAME]
 
 The following is an example of how it should look. Your path,os,version and username will be different
+
 anaconda upload --force /Users/samuel3/anaconda/conda-bld/osx-64/vcdat-0.1-py27_0.tar.bz2 -u samuel3
 
 ## Testing Conda vcdat build 
