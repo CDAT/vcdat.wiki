@@ -1,4 +1,4 @@
-**Building and pushing vcs-widgets to NPM**
+# **Building and pushing vcs-widgets to NPM**
 
 The vcs-widgets were built and pushed to the npm repo in the vcdat recipe build.sh file. 
 This file is located in 
@@ -7,7 +7,9 @@ This file is located in
 
 
 
-**The following commands no longer have to be performed.**
+
+
+## **The following commands no longer have to be performed.**
 
    **NPM**
 
