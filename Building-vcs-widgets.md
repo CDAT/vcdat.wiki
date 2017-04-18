@@ -5,12 +5,15 @@ This file is located in
      projects/UV-CDAT/vcdat/vcdat
      vi conda-recipe/vcdat/build.sh
 
+***
+
+
+
 
 
 
 
 ## **The following commands no longer have to be performed.**
-
    **NPM**
 
 1.	conda install –c conda-forge nodejs
