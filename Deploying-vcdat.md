@@ -8,9 +8,17 @@
 
 ## Conda Setup Delevoper
 1.	In conda-recipe directory
-2.	vi vcdat/meta.yaml (After opening this file type in the dependencies, which are all the conda packages vcdat needs) 
 
-3.	vi vcdat/build.sh (If any changes are made to the recipe stick it in here otherwise your file should look like this)
+
+2.	vi vcdat/meta.yaml 
+
+(After opening this file type in the dependencies, which are all the conda packages vcdat needs) 
+
+
+
+3.	vi vcdat/build.sh 
+
+(If any changes are made to the recipe stick it in here otherwise your file should look like this)
 
 4.	Verify you have the latest version of conda
 •	which conda 
