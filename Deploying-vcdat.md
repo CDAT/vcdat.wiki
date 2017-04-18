@@ -12,8 +12,12 @@
 2.	vi vcdat/meta.yaml 
 (After opening this file type in the dependencies, which are all the conda packages vcdat needs) 
 
+**PICTURE**
+
 3.	vi vcdat/build.sh 
 (If any changes are made to the recipe stick it in here otherwise your file should look like this)
+
+**PICTURE**
 
 4.	Verify you have the latest version of conda
 •	which conda 
@@ -28,14 +32,14 @@
 ## Upload Conda Package to User Account
 1.	binstar config --set verify_ssl False (This is to bypass lab firewall)
 
-2.	anaconda upload --force [path/to/conda/on/your/system]/conda-bld/[os]/vcdat-[version]-py27_0.tar.bz2 -u [CONDA_USERNAME]
+2.	anaconda upload --force **[path/to/conda/on/your/system]**/conda-bld/**[os]**/vcdat-**[version]**-py27_0.tar.bz2 -u **[CONDA_USERNAME]**
 
 The following is an example of how it should look. Your path,os,version and username will be different
 
-anaconda upload --force /Users/samuel3/anaconda/conda-bld/osx-64/vcdat-0.1-py27_0.tar.bz2 -u samuel3
+_anaconda upload --force /Users/samuel3/anaconda/conda-bld/osx-64/vcdat-0.1-py27_0.tar.bz2 -u samuel3_
 
 ## Testing Conda vcdat build 
-1.	conda create -n vcdat_test -c uvcdat/label/nightly -c conda-forge -c uvcdat –c CONDA_USERNAME vcdat
+1.	conda create -n vcdat_test -c uvcdat/label/nightly -c conda-forge -c uvcdat –c **CONDA_USERNAME** vcdat
 
 2.	source activate vcdat_test
 
