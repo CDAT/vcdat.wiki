@@ -7,10 +7,10 @@ This file is located in
 
 
 
-**The following commands no longer have to be performed. **
-***
+**The following commands no longer have to be performed.**
 
-   **  NPM **
+   **NPM**
+
 1.	conda install –c conda-forge nodejs
 2.	git clone git://github.com/GITHUB_USERNAME/vcs-widgets.git
 3.	cd vcs-widgets
