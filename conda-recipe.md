@@ -41,5 +41,7 @@ edit `conda-recipe/vcdat/meta.yaml` with new `package: version`, `source: git_re
     vcdat
 
 
+### https://anaconda.org/uvcdat
 
+### https://www.npmjs.com/package/vcs-widgets
 
