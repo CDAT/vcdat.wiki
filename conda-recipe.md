@@ -33,10 +33,6 @@ edit `conda-recipe/vcdat/meta.yaml` with new `package: version`, `source: git_re
     conda build vcdat
     anaconda upload ~/anaconda2/conda-bld/osx-64/vcdat-0.0.XYX-py27_1.tar.bz2 -u uvcdat
 
-### LINUX-64 Release
-
-    conda convert ~/anaconda2/conda-bld/osx-64/vcdat-0.0.XYX-py27_1.tar.bz2 -p linux-64
-    anaconda upload linux-64/vcdat-0.0.XYX-py27_1.tar.bz2 -u uvcdat
 
 ### Test Release
 
