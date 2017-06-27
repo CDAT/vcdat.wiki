@@ -9,7 +9,7 @@ edit `package.json` with new `version` number
     npm build
     npm publish
 
-### vcdat Release
+### vcdat OSX-64 Release
 
     cd ~/Projects/UV-CDAT/vcdat
     git pull origin master
@@ -33,6 +33,10 @@ edit `conda-recipe/vcdat/meta.yaml` with new `package: version`, `source: git_re
     conda build vcdat
     anaconda upload ~/anaconda2/conda-bld/osx-64/vcdat-0.0.XYX-py27_1.tar.bz2 -u uvcdat
 
+### LINUX-64 Release
+
+    conda convert ~/anaconda2/conda-bld/osx-64/vcdat-0.0.XYX-py27_1.tar.bz2 -p linux-64
+    anaconda upload linux-64/vcdat-0.0.XYX-py27_1.tar.bz2 -u uvcdat
 
 ### Test Release
 
@@ -44,4 +48,3 @@ edit `conda-recipe/vcdat/meta.yaml` with new `package: version`, `source: git_re
 ### https://anaconda.org/uvcdat
 
 ### https://www.npmjs.com/package/vcs-widgets
-
