@@ -11,7 +11,7 @@
 * Will continue with React
 * Matthew H updated all the Repo Projects, Issues, Road Map, and wiki
 * Matthew H will send out calendar invites for every Wednesday Meeting
-* Matthew H sent all the important links to the group also seen https://github.com/UV-CDAT/vcdat/wiki/Important_Links
+* Matthew H sent all the important links to the group also seen [here](https://github.com/UV-CDAT/vcdat/wiki/Important-Links)
 
 ---
 
