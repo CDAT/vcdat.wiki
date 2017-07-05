@@ -1,3 +1,34 @@
+### 7/5/17
+#### Kitware Roadmap Meeting
+
+* Dean, Matthew H, Aashish, Dan, Matthew M
+
+* Kitware will put VTKWeb back in as app backend
+* Kitware will look to remove mesalib for local builds
+* once vcs moves to openGL2 free upgrade
+* Dan and Aashish will continue backend development
+* Matthew H and Matthew M will continue frontend development
+* Will continue with React
+* Matthew H updated all the Repo Projects, Issues, Road Map, and wiki
+* Matthew H will send out calendar invites for every Wednesday Meeting
+* Matthew H sent all the important links to the group also seen https://github.com/UV-CDAT/vcdat/wiki/Important_Links
+
+---
+
+### 7/5/17
+#### DOE Demo Planning Meeting
+
+* Dean, Matthew, Jason, Jerry
+
+Order of Demo
+
+* Dean - uv-cdat gui
+* Matthew -vcdat
+* Jason - CWT
+
+---
+
+
 ### 5/23/17
 #### ToDo / Create Issues
 
