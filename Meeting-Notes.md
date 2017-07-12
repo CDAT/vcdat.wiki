@@ -1,3 +1,26 @@
+### 7/12/17
+#### vCDAT Weekly Meeting
+
+**Present**
+* Matthew H, Charles, Dean, Dan, Matthew M, Aashish
+
+**Reports**
+* Matthew H.
+  * vCDAT building / Releasing (behind)
+* Matthew M.
+  * Working on developer deployment
+* Dan
+  * VCS.js and VTK-Web roll back and review
+  
+**ToDo**
+* Development needs build with uvcdat nightly
+* mesalib: much better now (get newest version)
+* Matthew H will write Ubuntu developer setup instructions
+* Matthew H and Dean will demo vCDAT and UV-CDAT
+* Everyone needs to join Webex next week
+
+---
+
 ### 7/5/17
 #### Kitware Roadmap Meeting
 
