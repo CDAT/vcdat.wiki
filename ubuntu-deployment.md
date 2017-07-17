@@ -17,19 +17,15 @@
       cd vcdat
       ./scripts/setup_mac.sh
     
-* Turn on/off uvcdat tracking
+* Turn on/off uvcdat tracking permanently:
 
       source activate vcdat
-      uvcdat
+      python -c "import cdms2"
+      answer yes/no
 
-* press yes/no on dialog pop up box
-* close uvcdat
 * download data
 
-      ipython
-      > import vcs
-      > vcs.download_sample_data_files()
-      > exit()
+      vcs_download_sample_data
 
 * start the development server
 
