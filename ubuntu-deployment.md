@@ -1,0 +1,49 @@
+    apt update
+    apt upgrade
+    apt install git  openssl vim ruby npm
+    
+* [Set up Github ssh key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
+* [Download and install anaconda](https://www.continuum.io/downloads)
+* [Fork vcdat repo](https://github.com/UV-CDAT/vcdat)
+
+    cd Downloads/
+    bash Anaconda2-44.4.0-Linux-x86_64.sh
+    pip install virtualenv
+    conda config --set ssl_verify false
+    cd ~/Path/To/Projects
+    git clone git@github.com:USERNAME/vcdat.git
+    cd vcdat
+    ./scripts/setup_mac.sh
+    
+* Turn on/off uvcdat tracking
+
+    source activate vcdat
+    uvcdat
+
+* press yes/no on dialog pop up box
+* close uvcdat
+* download data
+
+    ipython
+    > import vcs
+    > vcs.download_sample_data_files()
+    > exit()
+
+* start the development server
+
+    ./scripts/autorun.sh
+
+* open browser to `localhost:5000`  
+* click the round `+` next to Variables in the upper left
+* click add
+* navigate to `anaconda2/envs/vcdat/share/uvcdat/sample/data/ctl.nc`
+* click `ctl.nv`
+* click `ctl`
+* drag `ctl` on to the canvas
+
+
+  
+
+
+
+    
