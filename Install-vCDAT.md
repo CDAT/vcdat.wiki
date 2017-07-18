@@ -1,7 +1,3 @@
-##### https://anaconda.org/uvcdat
-
-##### https://www.npmjs.com/package/vcs-widgets
-
 ### Installing vCDAT Release
 
 You need conda version 4.3.11
