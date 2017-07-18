@@ -10,13 +10,7 @@ This file is located in
 
 ***
 
-
-
-
-
-
-
-## **The following commands no longer have to be performed.**
+## **Releasing future builds of VCS-Widgets.**
    **NPM**
 
 1.	conda install –c conda-forge nodejs
