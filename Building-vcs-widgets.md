@@ -1,4 +1,4 @@
-# **Building and pushing vcs-widgets to NPM**
+**Building and pushing vcs-widgets to NPM**
 
 The vcs-widgets were built and pushed to the npm repo in the vcdat recipe build.sh file. 
 This file is located in 
@@ -10,8 +10,8 @@ This file is located in
 
 ***
 
-## **Releasing future builds of VCS-Widgets.**
-   **NPM**
+**Releasing future builds of VCS-Widgets.**
+**NPM**
 
 1.	conda install –c conda-forge nodejs
 2.	git clone git://github.com/GITHUB_USERNAME/vcs-widgets.git
@@ -22,7 +22,7 @@ This file is located in
 
 ***
 
-Linking VCS-Widgets
+**Linking VCS-Widgets**
 
     cd vcs-widgets
     npm link
