@@ -40,7 +40,9 @@
 
 ![](https://user-images.githubusercontent.com/438922/28264342-61465538-6a9f-11e7-9795-e798857a8ee3.png)
 
-  
+### Important Links
+* https://anaconda.org/uvcdat
+* https://www.npmjs.com/package/vcs-widgets  
 
 
 
