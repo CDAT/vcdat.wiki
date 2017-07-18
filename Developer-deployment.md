@@ -45,5 +45,11 @@
 * https://www.npmjs.com/package/vcs-widgets  
 
 
+### Updating vCDAT Packages
 
+    cd vcdat
+    git pull
+    ./scripts/setup.sh
+    cd frontend
+    npm install
     
