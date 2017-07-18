@@ -19,3 +19,12 @@ This file is located in
 4.	npm install
 5.	npm link
 6.	npm publish (need npm admin)
+
+***
+
+Linking VCS-Widgets
+
+    cd vcs-widgets
+    npm link
+    cd vcdat/frontend
+    npm link vcs-widgets
