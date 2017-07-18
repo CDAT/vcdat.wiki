@@ -7,4 +7,47 @@ Project: [vCDAT](https://github.com/UV-CDAT/vcdat)
 * [Install Instructions Users]()
 * [Install Instructions Developers](https://github.com/UV-CDAT/vcdat/wiki/developer-deployment)
 
+---
+
+Process
+* github / [Git Flow](https://guides.github.com/introduction/flow/index.html)
+  * Fork
+  * Feature Branch
+  * Merge Request (with tests)
+  * Code review 
+  * Merging 
+  * Testing: [Travis](https://travis-ci.com) 
+
+---
+
+Stack:
+* [React](https://facebook.github.io/react/)
+* [Flux](http://facebook.github.io/flux/)
+* [BackBone](http://backbonejs.org)
+* [Flask](http://flask.pocoo.org)
+* [SQLAlchemy](http://www.sqlalchemy.org)
+* [Gunicorn](http://gunicorn.org)
+
+---
+
+Testing:
+
+Instructions on how to install and set up KARMA + MOCHA + TRAVIS
+* [Karma - Mocha - Travis](https://github.com/pawpepe/testingTools-/wiki)
+* [Mocha](https://github.com/pawpepe/testingTools-/wiki/Mocha)
+
+---
+
+Plotting Libraries:
+* [d3](https://d3js.org)
+* [Canvas](http://canvasjs.com)
+* [VTK](https://kitware.github.io/vtk-js/)
+* [VCS](http://uvcdat.llnl.gov/documentation/vcs/vcs.html)
+* [matplotlib](http://matplotlib.org)
+
+---
+
+Reading:
+* [JavaScript: The Good Parts](http://shop.oreilly.com/product/9780596517748.do)
+
 LGTM https://github.com/integrations/lgtm
