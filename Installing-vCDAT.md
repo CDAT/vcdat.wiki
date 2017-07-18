@@ -1,5 +1,3 @@
-### Installing vCDAT Release
-
 You need conda version 4.3.11
 
     conda --version
