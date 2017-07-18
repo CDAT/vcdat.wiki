@@ -2,24 +2,23 @@
     
       apt update
       apt upgrade
-      apt install git  openssl vim ruby npm
+      apt install git openssl gcc libglu1-mesa mesa-utils libsm6 x11-apps
     
 * [Set up Github ssh key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 * [Download and install anaconda](https://www.continuum.io/downloads)
 * [Fork vcdat repo](https://github.com/UV-CDAT/vcdat)
 
       cd Downloads/
-      bash Anaconda2-44.4.0-Linux-x86_64.sh
-      pip install virtualenv
+      bash Anaconda2-44.4.0-OSYSTEM-x86_64.sh
       conda config --set ssl_verify false
       cd ~/Path/To/Projects
       git clone git@github.com:USERNAME/vcdat.git
       cd vcdat
-      ./scripts/setup_mac.sh
+      ./scripts/setup.sh
     
 * Turn on/off uvcdat tracking permanently:
 
-      source activate vcdat
+      source activate nightly
       python -c "import cdms2"
       answer yes/no
 
