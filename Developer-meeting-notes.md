@@ -17,7 +17,7 @@
 * Matthew M - vCDAT is installed now
 * Dan - Ran some tests, vtk-web will have benefits but not speed up. OpenGL instead of Mesa testing.
 
-**ToDO**
+**ToDo**
 * Matthew H - openGL2
 * Dan - vtk-web / vcs.js
 * Matthew M - Start reviewing and take over file select / open for variables 
