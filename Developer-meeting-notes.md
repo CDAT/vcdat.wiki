@@ -1,3 +1,30 @@
+### 7/19/17
+#### vCDAT Weekly Meeting
+
+**Present**
+* Matthew H, Dean, James, Charles, Dan, Matthew M, Aashish
+
+**Demos**
+* Dean - UV-CDAT
+* Matthew H - vCDAT
+* Aashish - GeoNoteBook
+* Matthew M - Girder
+* Dan - vcs.js roll back, mesalib vs openGL
+
+**Reports**
+* Matthew H - Changed build to use nightly builds. Working on Data Selecter
+* Aashish - Thinks Girder would be helpful
+* Matthew M - vCDAT is installed now
+* Dan - Ran some tests, vtk-web will have benefits but not speed up. OpenGL instead of Mesa testing.
+
+**ToDO**
+* Matthew H - openGL2
+* Dan - vtk-web / vcs.js
+* Matthew M - Start reviewing and take over file select / open for variables 
+* James - Review deploy instructions, deploy and report
+
+---
+
 ### 7/12/17
 #### vCDAT Weekly Meeting
 
