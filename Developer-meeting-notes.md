@@ -1,3 +1,21 @@
+### Date
+#### vCDAT Weekly Meeting
+**Present**
+**Demos**
+**Reports**
+**ToDo**
+
+---
+
+### 7/26/17
+#### vCDAT Weekly Meeting
+**Present**
+**Demos**
+**Reports**
+**ToDo**
+
+---
+
 ### 7/19/17
 #### vCDAT Weekly Meeting
 
