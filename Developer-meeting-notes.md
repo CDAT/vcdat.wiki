@@ -5,14 +5,30 @@
 **Reports**
 **ToDo**
 
+
 ---
 
 ### 7/26/17
 #### vCDAT Weekly Meeting
+
 **Present**
+* Matthew H, Dean, Aashish, Dan, Matthew M, Charles
+
 **Demos**
+* Matthew H - Plots wo/ mesalib
+* Matthew M - New File Explorer
+
 **Reports**
+* Matthew H - removed mesa lib started Variable selector
+* Matthew M - Finished file selector
+* Dan - rolled back vcs.js to use vtk-js
+
 **ToDo**
+* Matthew H - switch to bootswatch.com / spacelab (short turn fix)
+            - set up meeting for code review
+            - assign Matthew M Variable selector
+* Matthew M - File Explorer part two
+* Dan - vtk-web vcs.js PR for before next meeting
 
 ---
 
