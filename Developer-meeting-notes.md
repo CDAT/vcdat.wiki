@@ -5,10 +5,29 @@
 **Reports**
 **ToDo**
 
-
 ---
 
-### 7/26/17
+### 8/2/17
+#### vCDAT Weekly Meeting
+**Present**
+* Matthew H, Matthew M, Dan, Dean, James, Aashish
+
+**Demos**
+* Dan - no vtk-web / with vtk-web
+* Matthew M - color options
+
+**Reports**
+* Dan - vtk-web integrated, PR submitted, vtk will not open second window in next release
+* Matthew M - 
+* Matthew H - 
+
+**ToDo**
+* Matthew H - Merge Dan and Matthew M's PRs, create CSS issue for Matthew M
+* Matthew M - Clean up CSS to use Theme
+
+---
+###
+ 7/26/17
 #### vCDAT Weekly Meeting
 
 **Present**
