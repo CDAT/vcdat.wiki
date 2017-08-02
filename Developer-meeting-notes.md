@@ -24,7 +24,7 @@
 * Dan - rolled back vcs.js to use vtk-js
 
 **ToDo**
-* Matthew H - switch to bootswatch.com / spacelab (short turn fix)
+* Matthew H - switch to bootswatch.com / spacelab (short term fix)
             - set up meeting for code review
             - assign Matthew M Variable selector
 * Matthew M - File Explorer part two
