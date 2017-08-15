@@ -30,7 +30,7 @@ edit `conda-recipe/vcdat/meta.yaml` with new `package: version`, `source: git_re
 ### Publish Release
 
     cd /conda-recipe
-    conda build -c condo-forge -c uvcdat vcdat
+    conda build -c uvcdat/label/nightly -c conda-forge -c uvcdat vcdat
     anaconda upload ~/anaconda2/conda-bld/osx-64/vcdat-0.0.XYX-py27_1.tar.bz2 -u uvcdat
 
 
