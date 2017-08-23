@@ -1,3 +1,5 @@
+* [Jira](https://acme-climate.atlassian.net/secure/RapidBoard.jspa?rapidView=68&view=planning.nodetail&quickFilter=258&epics=visible)
+* [Confluence](https://acme-climate.atlassian.net/wiki/spaces/ESGF/pages/129479509/vCDAT+visual+Community+Data+Analysis+Tools)
 * [Deans Priorities from a Meeting 5/23/17](https://github.com/UV-CDAT/vcdat/wiki/Meeting-Notes)
 * [Road Map](https://github.com/UV-CDAT/vcdat/wiki/Road-Map)
 * [Backend](https://github.com/UV-CDAT/vcdat/projects/6)
