@@ -12,7 +12,7 @@
 * [Installing local from conda](https://github.com/UV-CDAT/vcdat/wiki/Install-vCDAT)
 * [Conda](https://anaconda.org/uvcdat)
 * [NPM](https://www.npmjs.com/package/vcs-widgets)
-* [VCS-Widgest](https://github.com/UV-CDAT/VCS-widgets)
+* [VCS-Widgets](https://github.com/UV-CDAT/VCS-widgets)
 * [VCS-JS](https://github.com/UV-CDAT/vcs-js)
 * [vCDAT](https://github.com/UV-CDAT/vcdat)
 * [Wiki](https://github.com/UV-CDAT/vcdat/wiki)
