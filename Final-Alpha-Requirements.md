@@ -8,6 +8,8 @@
   * Dan
 * 3d plots that require two variables
   * Matthew & James & Dan
+* Resize Bug (if cell size changes, plot does not redraw to fit new cell size)
+  * Dan
 
 ## From January (Yesterday) Release Meeting
 * empty cell should always show its configuration (currently only shows on hover)
