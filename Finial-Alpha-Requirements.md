@@ -1,0 +1,19 @@
+## From December Release Meeting
+* Clear button to work
+  * James & Dan
+* Opening more than .nc file extensions
+  * Matthew
+  * PR merged & works as expected. Needs a visual queue when a file un-openable by CDMS (i.e. .docx)
+* Python Crashing
+  * Dan
+* 3d plots that require two variables
+  * Matthew & James & Dan
+
+## From January (Yesterday) Release Meeting
+* empty cell should always show its configuration (currently only shows on hover)
+* selected non empty cells should show there configuration in the Inspector
+* more info tab in the file explore needs data returned from vcs-js
+* Testing Guide for manually browser test required before PR
+* coverage testing requirements
+* Rebuild ESGF-DEV to VCDAT-DEV and build a Jenkins testing server
+* Quick Start Documentation Guide
