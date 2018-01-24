@@ -1,23 +1,25 @@
 ## From December Release Meeting
 * Clear button to work
-  * James & Dan
+  * _James & Dan_
   * Front and Back end now working as expected
 * Opening more than .nc file extensions
-  * Matthew
+  * _Matthew_
   * PR merged & works as expected. Needs a visual queue when a file un-openable by CDMS (i.e. .docx)
 * Python Crashing
-  * Dan - PRs excepted and working as expected, just make sure to build with nightlies 
+  * _Dan_
+  * PRs excepted and working as expected, just make sure to build with nightlies 
 * 3d plots that require two variables
-  * Matthew & James & Dan
+  * _Matthew & James & Dan_
   * **Still Missing**
 * Resize Bug (if cell size changes, plot does not redraw to fit new cell size)
-  * Dan
+  * _Dan_
+  * **Still Missing**
 
 ## From January (Yesterday) Release Meeting
-* empty cell should always show its configuration (currently only shows on hover)
-* selected non empty cells should show there configuration in the Inspector
-* more info tab in the file explore needs data returned from vcs-js
+* Empty cell should always show its configuration (currently only shows on hover)
+* Selected non empty cells should show there configuration in the Inspector
+* More info tab in the file explore needs data returned from vcs-js
 * Testing Guide for manually browser test required before PR
-* coverage testing requirements
+* Coverage testing requirements
 * Rebuild ESGF-DEV to VCDAT-DEV and build a Jenkins testing server
 * Quick Start Documentation Guide
