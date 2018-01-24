@@ -16,6 +16,7 @@
   * **Still Missing**
 
 ## From January (Yesterday) Release Meeting
+* Build not working as intended
 * Empty cell should always show its configuration (currently only shows on hover)
 * Selected non empty cells should show there configuration in the Inspector
 * More info tab in the file explore needs data returned from vcs-js
