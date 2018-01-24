@@ -1,19 +1,25 @@
 ## From December Release Meeting
-* Clear button to work
+* ~Clear button to work~
   * _James & Dan_
   * Front and Back end now working as expected
-* Opening more than .nc file extensions
+* _Opening more than .nc file extensions_
   * _Matthew_
   * PR merged & works as expected. Needs a visual queue when a file un-openable by CDMS (i.e. .docx)
-* Python Crashing
+* ~Python Crashing~
   * _Dan_
   * PRs excepted and working as expected, just make sure to build with nightlies 
-* 3d plots that require two variables
-  * _Matthew & James & Dan_
-  * **Still Missing**
 * Resize Bug (if cell size changes, plot does not redraw to fit new cell size)
   * _Dan_
+  * kitware working on it
+  * cell grid option changes will fire clear and redraw from the front end.
+* plots that require two variables
+  * _Matthew & James & Dan_
+  * vcs function to return expected variables for GM
+  * vcs-js takes on variable or a list
   * **Still Missing**
+  * from vcs-js a function that takes a GM and returns a int (number of variables expected)
+  * quick dirty, hardcode if needed
+
 
 ## From January (Yesterday) Release Meeting
 * Build not working as intended
