@@ -14,10 +14,11 @@ Process
 * github / [Git Flow](https://guides.github.com/introduction/flow/index.html)
   * Fork
   * Feature Branch
-  * Merge Request (with tests)
-  * Code review 
-  * Merging 
-  * Testing: [Travis](https://travis-ci.com) 
+  * Pull Request (with tests)
+     * __Before making a pull request, run through the [Manual Tests](https://github.com/UV-CDAT/vcdat/wiki/Manual-Testing-Procedure) and confirm that no bugs were introduced__
+  * Testing: [Travis](https://travis-ci.com)
+  * Code review
+  * Merging
 
 ---
 
