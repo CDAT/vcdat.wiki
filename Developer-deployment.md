@@ -19,8 +19,7 @@
 * Turn on/off uvcdat tracking permanently:
 
       source activate nightly
-      python -c "import cdms2"
-      answer yes/no
+      export UVCDAT_ANONYMOUS_LOG=no
 
 * download data
 
