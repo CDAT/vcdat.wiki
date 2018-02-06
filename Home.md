@@ -4,7 +4,8 @@ Project: [CDAT](https://github.com/UV-CDAT/uvcdat)
 
 Developers: Matthew, Matthew, James, Dan
 Project: [vCDAT](https://github.com/UV-CDAT/vcdat)
-* [Install Instructions Users]()
+
+* [Install Instructions Users](https://github.com/UV-CDAT/vcdat/wiki/User-Installation)
 * [Install Instructions Developers](https://github.com/UV-CDAT/vcdat/wiki/developer-deployment)
 
 ---
