@@ -23,8 +23,7 @@ Process
 
 Stack:
 * [React](https://facebook.github.io/react/)
-* [Flux](http://facebook.github.io/flux/)
-* [BackBone](http://backbonejs.org)
+* [Redux](https://redux.js.org/)
 * [Flask](http://flask.pocoo.org)
 * [SQLAlchemy](http://www.sqlalchemy.org)
 * [Gunicorn](http://gunicorn.org)
@@ -36,6 +35,8 @@ Testing:
 Instructions on how to install and set up KARMA + MOCHA + TRAVIS
 * [Karma - Mocha - Travis](https://github.com/pawpepe/testingTools-/wiki)
 * [Mocha](https://github.com/pawpepe/testingTools-/wiki/Mocha)
+
+Detailed information about how to write tests for the frontend can be found [here](https://github.com/UV-CDAT/vcdat/blob/master/frontend/test/mocha/README.md).
 
 ---
 
