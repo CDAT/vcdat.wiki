@@ -14,7 +14,7 @@
   * [jQuery](http://api.jquery.com) callbacks
     * [.ajax](http://api.jquery.com/jQuery.ajax/)
   * Promises
-    * `get`, `then`, `when`
+    * `get`, `then`, `when`, `catch`
   * Generators
   * [bluebird](http://bluebirdjs.com/docs/getting-started.html)
 * generator functions ([Video](https://www.youtube.com/watch?v=QO07THdLWQo))
