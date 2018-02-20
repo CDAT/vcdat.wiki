@@ -26,3 +26,12 @@
 2. ```conda clean --all```
     * This will clean up all of the files that were created during the install procedure. 
 
+## Troubleshooting
+
+* `unable to load driver: swrast_dri.so`
+    * This can be fixed by exporting a variable containing the path to the missing file: `export LD_PRELOAD='/usr/lib/x86_64-linux-gnu/libstdc++.so.6'`
+
+  
+
+
+
