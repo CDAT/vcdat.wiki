@@ -31,7 +31,14 @@
 * `unable to load driver: swrast_dri.so`
     * This can be fixed by exporting a variable containing the path to the missing file: `export LD_PRELOAD='/usr/lib/x86_64-linux-gnu/libstdc++.so.6'`
 
-  
+* `ImportError: No module named ____`
+    * In the event that a dependency is not properly installed, please create a new [issue](https://github.com/UV-CDAT/vcdat/issues) with the following information:
+        * The output of `conda -V`
+        * The output of `conda list`
+        * The output of the install process when you ran `conda create`
+    * In order to work around the missing dependencies, simply run `pip install package` for each package found to be missing.(It may take several install and run cycles to find and install everything.)
+    * This is problem is currently not reproducible in the development environment, so if you are willing to lend us some time to look into the problem with you, we would appreciate it. 
+        
 
 
 
