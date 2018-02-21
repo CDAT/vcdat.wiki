@@ -37,7 +37,7 @@
         * The output of `conda list`
         * The output of the install process when you ran `conda create`
     * In order to work around the missing dependencies, simply run `pip install package` for each package found to be missing.(It may take several install and run cycles to find and install everything.)
-    * This is problem is currently not reproducible in the development environment, so if you are willing to lend us some time to look into the problem with you, we would appreciate it. 
+    * This problem is currently not reproducible in the development environment, so if you are willing to lend us some time to look into the problem with you, we would appreciate it. 
         
 
 
