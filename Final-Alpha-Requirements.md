@@ -29,7 +29,7 @@
 * ~Empty cell should always show its configuration (currently only shows on hover)~
 * ~Selected non empty cells should show there configuration in the Inspector~
 * More info tab in the file explore needs data returned from vcs-js
-* Testing Guide for manually browser test required before PR
-* Coverage testing requirements
+* ~Testing Guide for manually browser test required before PR~
+* ~Coverage testing requirements~
 * Rebuild ESGF-DEV to VCDAT-DEV and build a Jenkins testing server
-* Quick Start Documentation Guide
+* ~Quick Start Documentation Guide~
