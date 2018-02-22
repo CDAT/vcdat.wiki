@@ -10,6 +10,8 @@
 2. Next, run ```source activate vcdat``` to use the environment that we created.
 
 3. Lastly, run vCDAT itself. ```vcdat```
+    * After a few seconds, your browser should open and load vCDAT. _If no browser opens, open the log file listed in the terminal and run through the troubleshooting steps below._  
+
 
 * When you wish to stop running vCDAT, just ```ctrl+c``` the terminal window.
 * If you run other python programs, remember to run ```source deactivate``` to disable the conda environment.
@@ -28,16 +30,19 @@
 
 ## Troubleshooting
 
+* vCDAT seems to be running but no browser opens.
+    * This is often due to a missing dependency. Open the log file listed in the terminal and follow the troubleshooting steps below.
+
 * `unable to load driver: swrast_dri.so`
     * This can be fixed by exporting a variable containing the path to the missing file: `export LD_PRELOAD='/usr/lib/x86_64-linux-gnu/libstdc++.so.6'`
 
 * `ImportError: No module named ____`
-    * In the event that a dependency is not properly installed, please create a new [issue](https://github.com/UV-CDAT/vcdat/issues) with the following information:
+    * In order to work around the missing dependencies, simply run `pip install package` for each package found to be missing.(It may take several install and run cycles to find and install everything.)
+    * In the event that a dependency is not properly installed, please let us know by creating a new [issue](https://github.com/UV-CDAT/vcdat/issues) with the following information:
         * The output of `conda -V`
         * The output of `conda list`
         * The output of the install process when you ran `conda create`
-    * In order to work around the missing dependencies, simply run `pip install package` for each package found to be missing.(It may take several install and run cycles to find and install everything.)
-    * This problem is currently not reproducible in the development environment, so if you are willing to lend us some time to look into the problem with you, we would appreciate it. 
+        * The full error text from the vCDAT log file
         
 
 
