@@ -14,7 +14,7 @@ Process
   5. Pull Request (with tests)
      * __Before making a pull request, run through the [Manual Tests](https://github.com/UV-CDAT/vcdat/wiki/Manual-Testing-Procedure) and confirm that no bugs were introduced__
   6. Testing: [Travis](https://travis-ci.com)
-  7. If the Travis tests pass, someone other than yourself needs to review your code to assure that the [coding guidlines](https://github.com/UV-CDAT/vcdat/wiki/Coding-Guidelines) were followed.
+  7. If the Travis tests pass, someone other than yourself needs to review your code to ensure that the [coding guidlines](https://github.com/UV-CDAT/vcdat/wiki/Coding-Guidelines) were followed.
   8. After testing and review, the Pull Request is accepted and merged into master. Start again from step 3.
 
 ---
