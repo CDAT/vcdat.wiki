@@ -1,7 +1,7 @@
 [Home](https://github.com/UV-CDAT/vcdat/wiki)
 
 Developers
-  * [Developer Deployment](https://github.com/UV-CDAT/vcdat/wiki/Developer-deployment)
+  * [Developer Setup](https://github.com/UV-CDAT/vcdat/wiki/Developer-Setup)
   * [Developer Roadmap](https://github.com/UV-CDAT/vcdat/wiki/Developer-road-map)
   * [Developer Tutorials](https://github.com/UV-CDAT/vcdat/wiki/Developer-tutorials)
   * [Final Alpha Requirements](https://github.com/UV-CDAT/vcdat/wiki/Final-Alpha-Requirements)
