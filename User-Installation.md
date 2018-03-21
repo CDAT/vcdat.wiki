@@ -16,6 +16,10 @@
 * When you wish to stop running vCDAT, just ```ctrl+c``` the terminal window.
 * If you run other python programs, remember to run ```source deactivate``` to disable the conda environment.
 
+## Updating
+
+Run the following command in your terminal: `check_vcdat_update.py`
+The script will let you know if an update is available, and will offer to install it for you. 
 
 ## Uninstalling
 
