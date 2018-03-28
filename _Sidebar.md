@@ -4,7 +4,6 @@ Developers
   * [Developer Setup](https://github.com/UV-CDAT/vcdat/wiki/Developer-Setup)
   * [Developer Roadmap](https://github.com/UV-CDAT/vcdat/wiki/Developer-road-map)
   * [Developer Tutorials](https://github.com/UV-CDAT/vcdat/wiki/Developer-tutorials)
-  * [Final Alpha Requirements](https://github.com/UV-CDAT/vcdat/wiki/Final-Alpha-Requirements)
   * [Manual Testing Procedure](https://github.com/UV-CDAT/vcdat/wiki/Manual-Testing-Procedure)
   * [Releasing vCDAT](https://github.com/UV-CDAT/vcdat/wiki/Releasing-vCDAT)
   * [Releasing vcs-widgets](https://github.com/UV-CDAT/vcdat/wiki/Releasing-vcs-widgets)
