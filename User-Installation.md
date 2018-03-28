@@ -4,7 +4,7 @@
   * If you do have it, run `conda --version` and make sure the version is at least 4.3.11
   * You can run `conda install -n root "conda<4.3.13"` to update it if the version you have is too low. 
 
-1. From your terminal, run ```conda create -n vcdat -c uvcdat/label/nightly -c conda-forge -c uvcdat vcdat```
+1. From your terminal, run ```conda create -n vcdat -c cdat -c conda-forge vcdat```
    * This will make an environment named 'vcdat' and install vcdat inside of it.
 
 2. Next, run ```source activate vcdat``` to use the environment that we created.
