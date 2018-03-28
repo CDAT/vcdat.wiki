@@ -1,4 +1,4 @@
-[Home](https://github.com/UV-CDAT/vcdat/wiki)
+[Home](https://github.com/CDAT/vcdat/wiki)
 
 Developers
   * [Developer Setup](https://github.com/CDAT/vcdat/wiki/Developer-Setup)
