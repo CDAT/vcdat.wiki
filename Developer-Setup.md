@@ -6,7 +6,7 @@
     
 * [Set up Github ssh key](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent)
 * [Download and install anaconda](https://www.continuum.io/downloads)
-* [Fork vcdat repo](https://github.com/UV-CDAT/vcdat)
+* [Fork vcdat repo](https://github.com/CDAT/vcdat)
 
       cd Downloads/
       bash Anaconda2-44.4.0-OSYSTEM-x86_64.sh
@@ -40,7 +40,7 @@
 ![](https://user-images.githubusercontent.com/438922/28264342-61465538-6a9f-11e7-9795-e798857a8ee3.png)
 
 ### Important Links
-* https://anaconda.org/uvcdat
+* https://anaconda.org/cdat
 * https://www.npmjs.com/package/vcs-widgets  
 
 
