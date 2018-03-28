@@ -1,14 +1,13 @@
 [Home](https://github.com/UV-CDAT/vcdat/wiki)
 
 Developers
-  * [Developer Setup](https://github.com/UV-CDAT/vcdat/wiki/Developer-Setup)
-  * [Developer Roadmap](https://github.com/UV-CDAT/vcdat/wiki/Developer-road-map)
-  * [Developer Tutorials](https://github.com/UV-CDAT/vcdat/wiki/Developer-tutorials)
-  * [Manual Testing Procedure](https://github.com/UV-CDAT/vcdat/wiki/Manual-Testing-Procedure)
-  * [Releasing vCDAT](https://github.com/UV-CDAT/vcdat/wiki/Releasing-vCDAT)
-  * [Releasing vcs-widgets](https://github.com/UV-CDAT/vcdat/wiki/Releasing-vcs-widgets)
-  * [Developer Meeting Notes](https://github.com/UV-CDAT/vcdat/wiki/Developer-meeting-notes)
-  * [Developer Links](https://github.com/UV-CDAT/vcdat/wiki/Developer-links)
+  * [Developer Setup](https://github.com/CDAT/vcdat/wiki/Developer-Setup)
+  * [Developer Tutorials](https://github.com/CDAT/vcdat/wiki/Developer-tutorials)
+  * [Manual Testing Procedure](https://github.com/CDAT/vcdat/wiki/Manual-Testing-Procedure)
+  * [Releasing vCDAT](https://github.com/CDAT/vcdat/wiki/Releasing-vCDAT)
+  * [Releasing vcs-widgets](https://github.com/CDAT/vcdat/wiki/Releasing-vcs-widgets)
+  * [Developer Meeting Notes](https://github.com/CDAT/vcdat/wiki/Developer-meeting-notes)
+  * [Developer Links](https://github.com/CDAT/vcdat/wiki/Developer-links)
 
 Users
-  * [User Installation](https://github.com/UV-CDAT/vcdat/wiki/User-Installation)
+  * [User Installation](https://github.com/CDAT/vcdat/wiki/User-Installation)
