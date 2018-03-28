@@ -2,6 +2,7 @@
 
 Developers
   * [Developer Setup](https://github.com/CDAT/vcdat/wiki/Developer-Setup)
+  * [Coding Guidelines](https://github.com/CDAT/vcdat/wiki/Coding-Guidelines)
   * [Developer Tutorials](https://github.com/CDAT/vcdat/wiki/Developer-tutorials)
   * [Manual Testing Procedure](https://github.com/CDAT/vcdat/wiki/Manual-Testing-Procedure)
   * [Releasing vCDAT](https://github.com/CDAT/vcdat/wiki/Releasing-vCDAT)
