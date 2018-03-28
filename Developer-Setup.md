@@ -39,6 +39,10 @@
 
 ![](https://user-images.githubusercontent.com/438922/28264342-61465538-6a9f-11e7-9795-e798857a8ee3.png)
 
+### Developing a Feature
+
+When developing a feature for vCDAT, please follow the process listed [on the home page](https://github.com/CDAT/vcdat/wiki)
+
 ### Important Links
 * https://anaconda.org/cdat
 * https://www.npmjs.com/package/vcs-widgets  
