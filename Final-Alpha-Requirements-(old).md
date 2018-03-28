@@ -4,10 +4,10 @@
   * Front and Back end now working as expected
 * ~Python Crashing~
   * _Dan_
-  * PRs excepted and working as expected, just make sure to build with nightlies 
+  * PRs accepted and working as expected, just make sure to build with nightlies 
 * ~_Opening more than .nc file extensions_~
   * _Matthew_
-  * PR merged & works as expected. Needs a visual queue when a file un-openable by CDMS (i.e. .docx)
+  * PR merged & works as expected. ~Needs a visual queue when a file un-openable by CDMS (i.e. .docx)~
 * Resize Bug (if cell size changes, plot does not redraw to fit new cell size)
   * _Dan_
   * kitware working on it
