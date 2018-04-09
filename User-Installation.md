@@ -47,6 +47,9 @@ The script will let you know if an update is available, and will offer to instal
         * The output of `conda list`
         * The output of the install process when you ran `conda create`
         * The full error text from the vCDAT log file
+
+* Plots are much larger than they should be
+    * This is generally an issue with improper graphics drivers. Check out the support document [here]to fix the issue.(https://github.com/CDAT/vcdat/wiki/Linux-Driver-updates)
         
 
 
