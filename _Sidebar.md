@@ -12,3 +12,4 @@ Developers
 
 Users
   * [User Installation](https://github.com/CDAT/vcdat/wiki/User-Installation)
+  * [Ubuntu nvidia Driver](https://github.com/CDAT/vcdat/wiki/Linux-Driver-updates)
