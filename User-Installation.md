@@ -49,8 +49,8 @@ The script will let you know if an update is available, and will offer to instal
         * The full error text from the vCDAT log file
 
 * Plots are much larger than they should be
-    * This is generally an issue with improper graphics drivers. Check out the support document [here]to fix the issue.(https://github.com/CDAT/vcdat/wiki/Linux-Driver-updates)
-        
-
-
-
+    * This is generally caused by a missing graphics driver
+    * Install or upgrade your graphics driver by following the generalized steps below.
+    * First, determine the brand of graphics card your computer has. (Intel, Nvidia, AMD, etc.)
+    * _Before proceeding to the next step ensure that all critical files are backed up. Installing an incorrect or corrupt driver can cause the OS to become unable to render a graphical user interface. This can often be fixed by entering the OS's recovery mode and uninstalling the faulty driver, but this can be a tedious process._
+    * Then install an up to date driver for that platform from a reliable source, such as your operating system's package manager.
