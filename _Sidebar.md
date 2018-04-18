@@ -12,4 +12,5 @@ Developers
 
 Users
   * [User Installation](https://github.com/CDAT/vcdat/wiki/User-Installation)
+  * [Troubleshooting](https://github.com/CDAT/vcdat/wiki/Troubleshooting)
   * [Contact Us](https://github.com/CDAT/vcdat/wiki/Contact-Us)
