@@ -1,7 +1,6 @@
 ## Troubleshooting
 
-* vCDAT seems to be running but no browser opens.
-    * This is often due to a missing dependency. Open the log file listed in the terminal and follow the troubleshooting steps below.
+In order to troubleshoot issues with a vCDAT, open the log file while vcdat is running and compare any errors, starting from the top, to the ones listed here.
 
 * `unable to load driver: swrast_dri.so`
     * This can be fixed by exporting a variable containing the path to the missing file: `export LD_PRELOAD='/usr/lib/x86_64-linux-gnu/libstdc++.so.6'`
@@ -10,6 +9,10 @@
     * First, try the above step and set the LD_PRELOAD to a valid path.
     * If you are on a mac and vCDAT is running on a remote machine, copy the following into a bash terminal: `defaults write org.macosforge.xquartz.X11 enable_iglx -bool true`
     * After running that command, __restart your computer, or the change will not take effect__. 
+
+* If the above steps did not fix the issue, and you installed vCDAT on a remote server
+    * Make sure that the vcdat environment is sourced prior to the next step
+    * Run `conda install -c conda-forge mesalib`
 
 * `ImportError: No module named ____`
     * In order to work around the missing dependencies, simply run `pip install package` for each package found to be missing.(It may take several install and run cycles to find and install everything.)
