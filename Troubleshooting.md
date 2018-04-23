@@ -28,3 +28,4 @@ In order to troubleshoot issues with a vCDAT, open the log file while vcdat is r
     * First, determine the brand of graphics card your computer has. (Intel, Nvidia, AMD, etc.)
     * _Before proceeding to the next step ensure that all critical files are backed up. Installing an incorrect or corrupt driver can cause the OS to become unable to render a graphical user interface. This can often be fixed by entering the OS's recovery mode and uninstalling the faulty driver, but this can be a tedious process._
     * Then install an up to date driver for that platform from a reliable source, such as your operating system's package manager.
+    * If you cannot update your driver, or if the problem persists, try installing mesa-lib: `conda install -c conda-forge mesalib`
