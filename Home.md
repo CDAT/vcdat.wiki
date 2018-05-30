@@ -1,20 +1,20 @@
-vCDAT is a part of [CDAT](https://github.com/UV-CDAT). You can install the full CDAT package by following the [CDAT installation guide](https://github.com/UV-CDAT/uvcdat/wiki/Install-using-Anaconda).
+vCDAT is a part of [CDAT](https://github.com/CDAT). You can install the full CDAT package by following the [CDAT installation guide](https://github.com/CDAT/uvcdat/wiki/Install-using-Anaconda).
 
 If you would like to install vCDAT by itself, choose one of the guides below.
-* [Install Instructions Users](https://github.com/UV-CDAT/vcdat/wiki/User-Installation)
-* [Install Instructions Developers](https://github.com/UV-CDAT/vcdat/wiki/developer-deployment)
+* [Install Instructions Users](https://github.com/CDAT/vcdat/wiki/User-Installation)
+* [Install Instructions Developers](https://github.com/CDAT/vcdat/wiki/developer-deployment)
 
 ---
 
 Process
   1. Create a fork of vCDAT and clone it.
-  2. Add a remote named _upstream_ that points to the main repo at `https://github.com/UV-CDAT/vcdat`
+  2. Add a remote named _upstream_ that points to the main repo at `https://github.com/CDAT/vcdat`
   3. Checkout the master branch and run `git fetch upstream` followed by `git rebase upstream/master` if fetch found any updates
   4. You master branch is now synced. Make a new branch for your feature. `git checkout -b my_feature_branch`
   5. Pull Request (with tests)
-     * __Before making a pull request, run through the [Manual Tests](https://github.com/UV-CDAT/vcdat/wiki/Manual-Testing-Procedure) and confirm that no bugs were introduced__
+     * __Before making a pull request, run through the [Manual Tests](https://github.com/CDAT/vcdat/wiki/Manual-Testing-Procedure) and confirm that no bugs were introduced__
   6. Testing: [Travis](https://travis-ci.com)
-  7. If the Travis tests pass, someone other than yourself needs to review your code to ensure that the [coding guidlines](https://github.com/UV-CDAT/vcdat/wiki/Coding-Guidelines) were followed.
+  7. If the Travis tests pass, someone other than yourself needs to review your code to ensure that the [coding guidlines](https://github.com/CDAT/vcdat/wiki/Coding-Guidelines) were followed.
   8. After testing and review, the Pull Request is accepted and merged into master. Start again from step 3.
 
 ---
@@ -34,7 +34,7 @@ Instructions on how to install and set up KARMA + MOCHA + TRAVIS
 * [Karma - Mocha - Travis](https://github.com/pawpepe/testingTools-/wiki)
 * [Mocha](https://github.com/pawpepe/testingTools-/wiki/Mocha)
 
-Detailed information about how to write tests for the frontend can be found [here](https://github.com/UV-CDAT/vcdat/blob/master/frontend/test/mocha/README.md).
+Detailed information about how to write tests for the frontend can be found [here](https://github.com/CDAT/vcdat/blob/master/frontend/test/mocha/README.md).
 
 ---
 
