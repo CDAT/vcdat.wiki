@@ -1,3 +1,30 @@
+### vcdat OSX-64 Release
+* _Before you can release vCDAT you must be listed as a co-owner of the cdat organization_
+* cd into the vcdat directory and make sure that you are using the base conda environment. (Run `source deactivate` to go from _nightly_ to _base_ for instance)
+
+Once that is done, begin running each command below:
+
+```sh
+mkdir ~/conda-bld # Creates a directory for our build to go
+conda install -q anaconda-client conda-build # Needed in order to build and upload our package
+conda config --set anaconda_upload no # Prevents auto upload since we want to do that ourselves
+conda install -f six # Not sure this is needed. It was in the old script, and it doesn't hurt to have it
+git clone git://github.com/cdat/conda-recipes # Contains the prep_for_build script that we use
+cd conda-recipes
+ln -s ../conda vcdat # Creates a symbolic link to our conda directory so that prep_for_build can find it
+python ./prep_for_build.py -v $NEW_VERSION # Creates our meta.yaml with the given semantic version number (0.0.0)
+conda build -c cdat -c conda-forge vcdat # Build the production version of the package
+anaconda -t $CONDA_UPLOAD_TOKEN upload -u cdat $BUILT_PACKAGE --force
+# $CONDA_UPLOAD_TOKEN: can be retrieved from https://anaconda.org/cdat/settings/access
+# $BUILT_PACKAGE: The full path to the newly built .tar.bz2 package. Use the path output by conda build
+```
+
+Finally, make sure to test the release:
+
+    conda create -n vcdat-version vcdat -c cdat -c conda-forge 
+    source activate vcdat-version
+    vcdat --print
+
 ### vcs-widgets Release
 
     cd ~/Projects/UV-CDAT/vcs-widgets
@@ -9,38 +36,6 @@ edit `package.json` with new `version` number
     npm build
     npm publish
 
-### vcdat OSX-64 Release
+#### https://anaconda.org/cdat
 
-    cd ~/Projects/UV-CDAT/vcdat
-    git pull origin master
-    source activate vcdat
-
-edit `backend/requirements.txt` with latest version of `cdms2`, `vcs`, `uvcdat`
-
-edit `conda-recipe/vcdat/meta.yaml` with new `package: version`, `source: git_rev`
-
-    ./scripts/setup_mac.py
-    cd frontend
-    npm install
-
-### Test Build 
-
-    ./scripts/autorun.py
-
-### Publish Release
-
-    cd /conda-recipe
-    conda build -c uvcdat/label/nightly -c conda-forge -c uvcdat vcdat
-    anaconda upload ~/anaconda2/conda-bld/osx-64/vcdat-0.0.XYX-py27_1.tar.bz2 -u uvcdat
-
-
-### Test Release
-
-    conda create -n vcdat-version vcdat -c conda-forge -c uvcdat
-    source activate vcdat-version
-    vcdat
-
-
-### https://anaconda.org/uvcdat
-
-### https://www.npmjs.com/package/vcs-widgets
+#### https://www.npmjs.com/package/vcs-widgets
