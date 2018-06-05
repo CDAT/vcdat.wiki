@@ -28,7 +28,6 @@ _Please note that vCDAT is still under development. While it is is capable of ru
 2. Run ```source activate vcdat``` to use the environment that we created.
 
 3. Run the following command to start up vcdat: `vcdat --print --no-browser`
-    * _Note: Do not use the '&' character to run it in the background. This generally causes the vcdat server to fail to send the application to your browser._
 
 4. vCDAT will output a variety of log information. Note down the two port numbers that it bound to. In general these will be 5000 and 8000, but they might change slightly if those ports are not available. 
 
