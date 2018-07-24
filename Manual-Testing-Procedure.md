@@ -1,6 +1,6 @@
 Until selenium testing is up and working, the following will serve to catch application errors that unit testing misses.
 
-(All data can be found in the sample data from vcs's download_sample_data function)
+(All data can be found in the sample data from vcs's download_sample_data function or by running `vcs_download_sample_data` from the command line)
 
 * Make a default plot:
   1. Load variable `clt` from `clt.nc` with default dimensions.
