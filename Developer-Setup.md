@@ -32,7 +32,7 @@
 * open browser to `localhost:5000`  
 * click the round `+` next to Variables in the upper left
 * click add
-* navigate to `anaconda2/envs/vcdat/share/uvcdat/sample/data/ctl.nc`
+* navigate to `anaconda2/envs/nightly/share/uvcdat/sample/data/ctl.nc`
 * click `ctl.nv`
 * click `ctl`
 * drag `ctl` on to the canvas
