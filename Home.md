@@ -1,4 +1,4 @@
-vCDAT is a part of [CDAT](https://github.com/CDAT). You can install the full CDAT package by following the [CDAT installation guide](https://github.com/CDAT/uvcdat/wiki/Install-using-Anaconda).
+vCDAT is a part of [CDAT](https://github.com/CDAT). You can install the full CDAT package by following the [CDAT installation guide](https://github.com/CDAT/cdat/wiki/Install-using-Anaconda).
 
 If you would like to install vCDAT by itself, choose one of the guides below.
 * [Install Instructions Users](https://github.com/CDAT/vcdat/wiki/User-Installation)
@@ -10,7 +10,7 @@ Process
   1. Create a fork of vCDAT and clone it.
   2. Add a remote named _upstream_ that points to the main repo at `https://github.com/CDAT/vcdat`
   3. Checkout the master branch and run `git fetch upstream` followed by `git rebase upstream/master` if fetch found any updates
-  4. You master branch is now synced. Make a new branch for your feature. `git checkout -b my_feature_branch`
+  4. Your master branch is now synced. Make a new branch for your feature. `git checkout -b my_feature_branch`
   5. Pull Request (with tests)
      * __Before making a pull request, run through the [Manual Tests](https://github.com/CDAT/vcdat/wiki/Manual-Testing-Procedure) and confirm that no bugs were introduced__
   6. Testing: [Travis](https://travis-ci.com)
