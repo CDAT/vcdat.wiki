@@ -2,7 +2,7 @@ vCDAT is a part of [CDAT](https://github.com/CDAT). You can install the full CDA
 
 If you would like to install vCDAT by itself, choose one of the guides below.
 * [Install Instructions Users](https://github.com/CDAT/vcdat/wiki/User-Installation)
-* [Install Instructions Developers](https://github.com/CDAT/vcdat/wiki/developer-deployment)
+* [Install Instructions Developers](https://github.com/CDAT/vcdat/wiki/Developer-Setup)
 
 ---
 
