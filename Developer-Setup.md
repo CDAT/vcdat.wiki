@@ -7,6 +7,8 @@
 * [Local vcs-widgets](#local-vcs-widgets)
 * [Important Links](#important-links)
 
+---
+
 ### Installation
 * Basics
     
