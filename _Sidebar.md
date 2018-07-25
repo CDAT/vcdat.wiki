@@ -6,7 +6,6 @@ Developers
   * [Developer Tutorials](https://github.com/CDAT/vcdat/wiki/Developer-tutorials)
   * [Manual Testing Procedure](https://github.com/CDAT/vcdat/wiki/Manual-Testing-Procedure)
   * [Releasing vCDAT](https://github.com/CDAT/vcdat/wiki/Releasing-vCDAT)
-  * [Releasing vcs-widgets](https://github.com/CDAT/vcdat/wiki/Releasing-vcs-widgets)
   * [Developer Meeting Notes](https://github.com/CDAT/vcdat/wiki/Developer-meeting-notes)
   * [Developer Links](https://github.com/CDAT/vcdat/wiki/Developer-links)
 
