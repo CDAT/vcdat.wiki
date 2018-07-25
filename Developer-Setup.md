@@ -1,3 +1,11 @@
+### Contents
+* [Installation](#installation)
+* [Before Running vCDAT](before-running-vcdat)
+* [Running vCDAT](running-vcdat)
+* [Developing a Feature](developing-a-feature)
+* [Updating vCDAT npm Packages](updating-vcdat-npm-packages)
+* [Local vcs-widgets](local-vcs-widgets)
+* [Important Links](important-links)
 
 ### Installation
 * Basics
