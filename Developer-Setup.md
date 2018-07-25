@@ -1,3 +1,5 @@
+
+### Installation
 * Basics
     
       apt update
@@ -15,18 +17,22 @@
       git clone git@github.com:USERNAME/vcdat.git
       cd vcdat
       ./scripts/setup.sh
-    
-* Turn on/off uvcdat tracking permanently:
 
-      source activate nightly
+### Before Running vCDAT
+    
+* Turn on/off uvcdat tracking:
+
       export UVCDAT_ANONYMOUS_LOG=no
 
 * download data
 
       vcs_download_sample_data
 
+### Running vCDAT
+
 * start the development server
 
+      source activate nightly
       ./scripts/autorun.sh
 
 * open browser to `localhost:5000`  
@@ -43,11 +49,6 @@
 
 When developing a feature for vCDAT, please follow the process listed [on the home page](https://github.com/CDAT/vcdat/wiki)
 
-### Important Links
-* https://anaconda.org/cdat
-* https://www.npmjs.com/package/vcs-widgets  
-
-
 ### Updating vCDAT npm Packages
 
     cd vcdat
@@ -56,7 +57,7 @@ When developing a feature for vCDAT, please follow the process listed [on the ho
     cd frontend
     npm install
 
-### Set up vCDAT to use vcs-widgets locally
+### Local vcs-widgets
 
 When running the autorun script you may see the following line displayed:
 
@@ -74,4 +75,7 @@ To get a local version into vcdat we just need to tell npm to link it.
 
 Now when you execute the autorun script the symlink message should be gone, and the widgets should reflect the local version that was linked. 
 
+### Important Links
+* https://anaconda.org/cdat
+* https://www.npmjs.com/package/vcs-widgets  
     
