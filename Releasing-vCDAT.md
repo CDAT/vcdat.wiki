@@ -1,3 +1,5 @@
+**This documentation is deprecated and no longer maintained. Check out the new and improved documentation [here](https://cdat.github.io/vcdat/docs/html/index.html)**.
+
 ### vcdat OSX-64 Release
 * _Before you can release vCDAT you must be listed as a co-owner of the cdat organization_
 * cd into the vcdat directory and make sure that you are using the base conda environment. (Run `source deactivate` to go from _nightly_ to _base_ for instance)
