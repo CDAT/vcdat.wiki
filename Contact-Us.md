@@ -1,3 +1,5 @@
+**This documentation is deprecated and no longer maintained. Check out the new and improved documentation [here](https://cdat.github.io/vcdat/docs/html/index.html)**.
+
 Found a bug? Have an idea that would make vCDAT better or easier to use? Let us know using one of the contact methods below!
 
 # Submit an Issue
