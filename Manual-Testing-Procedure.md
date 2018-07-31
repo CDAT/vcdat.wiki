@@ -1,3 +1,5 @@
+**This documentation is deprecated and no longer maintained. Check out the new and improved documentation [here](https://cdat.github.io/vcdat/docs/html/index.html)**.
+
 Until selenium testing is up and working, the following will serve to catch application errors that unit testing misses.
 
 (All data can be found in the sample data from vcs's download_sample_data function or by running `vcs_download_sample_data` from the command line)
