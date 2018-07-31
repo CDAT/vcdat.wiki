@@ -1,3 +1,5 @@
+**This documentation is deprecated and no longer maintained. Check out the new and improved documentation [here](https://cdat.github.io/vcdat/docs/html/index.html)**.
+
 ### Contents
 * [Installation](#installation)
 * [Before Running vCDAT](#before-running-vcdat)
