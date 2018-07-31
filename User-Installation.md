@@ -1,3 +1,4 @@
+**This documentation is deprecated and no longer maintained. Check out the new and improved documentation [here](https://cdat.github.io/vcdat/docs/html/index.html)**.
 ## Installing 
 
 * If you don't already have Anaconda, download the Anaconda software package for your system: [Linux](https://conda.io/docs/user-guide/install/linux.html) or [Mac](https://conda.io/docs/user-guide/install/macos.html)
